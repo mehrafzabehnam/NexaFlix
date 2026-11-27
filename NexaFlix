@@ -1,0 +1,31 @@
+plugins {
+    id("com.android.application") version "8.7.3" apply false
+    id("org.jetbrains.kotlin.android") version "2.0.21" apply false
+    id("org.jetbrains.kotlin.plugin.compose") version "2.0.21" apply false
+}
+
+org.gradle.jvmargs=-Xmx2g -Dfile.encoding=UTF-8
+android.useAndroidX=true
+kotlin.code.style=official
+
+# NexaFlix Reference Build 1.0.0
+
+Reference-inspired Android UI starter based on publicly listed Next Movie and SantrooFilm feature descriptions.
+Creator: Behnam MehrAfza
+Contact: mehrafzabehnam@gmail.com
+
+## Build
+Push this project to GitHub, then run the `Android Debug APK` GitHub Actions workflow.
+Artifact: `NexaFlix-debug-apk`.
+
+## Important status
+This is a UI starter with sample catalog data. It does not yet connect to a real content catalog,
+video streaming provider, download server, user account backend, comments/reviews backend,
+push notifications, or cloud watch history. Play/download/request actions are placeholders.
+No copyrighted media files are included. Connect a licensed content provider before enabling
+real playback or downloads.
+
+pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
+dependencyResolutionManagement { repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS); repositories { google(); mavenCentral() } }
+rootProject.name = "NexaFlix"
+include(":app")
